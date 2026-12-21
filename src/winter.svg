@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <g fill="#b6cbb6" opacity=".045">
+    <path d="M80 800V618L38 682h21l-36 57h26L0 800zm105 0V547l-54 82h28l-46 73h33l-54 98zm920 0V580l-48 74h24l-42 67h29l-48 79zm95 0V650l-41 62h20l-33 52h21l-20 36z"/>
+    <circle cx="132" cy="133" r="2"/><circle cx="319" cy="88" r="2"/><circle cx="1008" cy="171" r="2"/><circle cx="1105" cy="71" r="3"/>
+  </g>
+</svg>
