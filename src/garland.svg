@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="120" viewBox="0 0 600 120">
+  <path d="M-3 13C49 13 53 51 100 51S151 13 200 13s53 38 100 38 51-38 100-38 53 38 100 38 51-38 103-38" fill="none" stroke="#b5a879" stroke-width="2" opacity=".8"/>
+  <g stroke="#d8c99e" stroke-width="2" stroke-linecap="round"><path d="M25 19l-2 8M70 46l-3 8M112 51v9M155 36l3 8M200 13v9M245 32l-3 8M287 50v9M330 45l3 8M375 20l3 8M420 18l-2 8M465 43l-3 8M507 51v9M550 36l3 8M590 14v9"/></g>
+  <g opacity=".9">
+    <g fill="#f2d58e"><circle cx="23" cy="33" r="5"/><circle cx="112" cy="66" r="5"/><circle cx="200" cy="28" r="5"/><circle cx="287" cy="65" r="5"/><circle cx="375" cy="34" r="5"/><circle cx="465" cy="57" r="5"/><circle cx="550" cy="50" r="5"/></g>
+    <g fill="#e79e88"><circle cx="67" cy="60" r="5"/><circle cx="158" cy="50" r="5"/><circle cx="242" cy="46" r="5"/><circle cx="333" cy="59" r="5"/><circle cx="418" cy="32" r="5"/><circle cx="507" cy="66" r="5"/><circle cx="590" cy="29" r="5"/></g>
+  </g>
+</svg>
